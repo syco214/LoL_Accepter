@@ -1,0 +1,184 @@
+2025-08-01 23:07:09,078 - INFO - Template-based League Auto Accept initialized
+2025-08-01 23:07:09,079 - INFO - Press Ctrl+C to stop the application
+2025-08-01 23:07:09,079 - INFO - Starting template-based auto-accept loop...
+2025-08-01 23:07:09,079 - INFO - Looking for League of Legends accept button...
+2025-08-01 23:07:09,080 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:09,080 - INFO - Scanning for accept button...
+2025-08-01 23:07:09,080 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:09,113 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:09,113 - INFO - Captured League window
+2025-08-01 23:07:09,114 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:09,128 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:10,130 - INFO - Scanning for accept button...
+2025-08-01 23:07:10,131 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:10,156 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:10,156 - INFO - Captured League window
+2025-08-01 23:07:10,157 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:10,173 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:11,174 - INFO - Scanning for accept button...
+2025-08-01 23:07:11,175 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:11,199 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:11,199 - INFO - Captured League window
+2025-08-01 23:07:11,200 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:11,216 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:12,216 - INFO - Scanning for accept button...
+2025-08-01 23:07:12,217 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:12,248 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:12,248 - INFO - Captured League window
+2025-08-01 23:07:12,249 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:12,262 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:13,263 - INFO - Scanning for accept button...
+2025-08-01 23:07:13,263 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:13,288 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:13,289 - INFO - Captured League window
+2025-08-01 23:07:13,289 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:13,302 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:14,303 - INFO - Scanning for accept button...
+2025-08-01 23:07:14,303 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:14,329 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:14,329 - INFO - Captured League window
+2025-08-01 23:07:14,330 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:14,343 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:15,343 - INFO - Scanning for accept button...
+2025-08-01 23:07:15,344 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:15,372 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:15,372 - INFO - Captured League window
+2025-08-01 23:07:15,373 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:15,387 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:16,387 - INFO - Scanning for accept button...
+2025-08-01 23:07:16,388 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:16,412 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:16,413 - INFO - Captured League window
+2025-08-01 23:07:16,413 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:16,427 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:17,428 - INFO - Scanning for accept button...
+2025-08-01 23:07:17,428 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:17,452 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:17,453 - INFO - Captured League window
+2025-08-01 23:07:17,453 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:17,467 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:18,467 - INFO - Scanning for accept button...
+2025-08-01 23:07:18,468 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:18,489 - INFO - Found League window: -1555, 175, 1280x720
+2025-08-01 23:07:18,490 - INFO - Captured League window
+2025-08-01 23:07:18,490 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:18,505 - INFO - No accept button found - waiting for next check...
+2025-08-01 23:07:19,505 - INFO - Scanning for accept button...
+2025-08-01 23:07:19,506 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:19,526 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:19,526 - INFO - Captured League window
+2025-08-01 23:07:19,527 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:19,528 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:19,528 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:19,634 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 1
+2025-08-01 23:07:19,634 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:21,635 - INFO - Scanning for accept button...
+2025-08-01 23:07:21,636 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:21,659 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:21,659 - INFO - Captured League window
+2025-08-01 23:07:21,660 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:21,660 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:21,661 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:21,766 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 2
+2025-08-01 23:07:21,766 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:23,767 - INFO - Scanning for accept button...
+2025-08-01 23:07:23,768 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:23,793 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:23,794 - INFO - Captured League window
+2025-08-01 23:07:23,795 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:23,795 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:23,795 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:23,898 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 3
+2025-08-01 23:07:23,899 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:25,899 - INFO - Scanning for accept button...
+2025-08-01 23:07:25,900 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:25,923 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:25,923 - INFO - Captured League window
+2025-08-01 23:07:25,924 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:25,924 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:25,924 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:26,029 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 4
+2025-08-01 23:07:26,030 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:28,030 - INFO - Scanning for accept button...
+2025-08-01 23:07:28,031 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:28,048 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:28,048 - INFO - Captured League window
+2025-08-01 23:07:28,049 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:28,049 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:28,049 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:28,154 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 5
+2025-08-01 23:07:28,154 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:30,155 - INFO - Scanning for accept button...
+2025-08-01 23:07:30,156 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:30,175 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:30,175 - INFO - Captured League window
+2025-08-01 23:07:30,176 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:30,176 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:30,177 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:30,280 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 6
+2025-08-01 23:07:30,280 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:32,280 - INFO - Scanning for accept button...
+2025-08-01 23:07:32,281 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:32,301 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:32,301 - INFO - Captured League window
+2025-08-01 23:07:32,301 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:32,302 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:32,302 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:32,404 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 7
+2025-08-01 23:07:32,404 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:34,405 - INFO - Scanning for accept button...
+2025-08-01 23:07:34,406 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:34,424 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:34,424 - INFO - Captured League window
+2025-08-01 23:07:34,425 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:34,425 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:34,425 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:34,530 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 8
+2025-08-01 23:07:34,531 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:36,532 - INFO - Scanning for accept button...
+2025-08-01 23:07:36,533 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:36,559 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:36,559 - INFO - Captured League window
+2025-08-01 23:07:36,559 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:36,560 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:36,560 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:36,662 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 9
+2025-08-01 23:07:36,662 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:38,663 - INFO - Scanning for accept button...
+2025-08-01 23:07:38,664 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:38,681 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:38,681 - INFO - Captured League window
+2025-08-01 23:07:38,682 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:38,682 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:38,682 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:38,783 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 10
+2025-08-01 23:07:38,783 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:40,783 - INFO - Scanning for accept button...
+2025-08-01 23:07:40,784 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:40,808 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:40,808 - INFO - Captured League window
+2025-08-01 23:07:40,808 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:40,809 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:40,809 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:40,910 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 11
+2025-08-01 23:07:40,910 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:42,911 - INFO - Scanning for accept button...
+2025-08-01 23:07:42,912 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:42,932 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:42,932 - INFO - Captured League window
+2025-08-01 23:07:42,933 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:42,933 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:42,933 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:43,034 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 12
+2025-08-01 23:07:43,034 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:45,035 - INFO - Scanning for accept button...
+2025-08-01 23:07:45,035 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:45,056 - INFO - Found League window: -32000, -32000, 160x28
+2025-08-01 23:07:45,056 - INFO - Captured League window
+2025-08-01 23:07:45,057 - INFO - Loaded template from: accept.png
+2025-08-01 23:07:45,057 - INFO - Template match found with confidence: 1.000
+2025-08-01 23:07:45,057 - INFO - Accept button detected at (-31881, -31962)
+2025-08-01 23:07:45,158 - INFO - Clicked accept button at coordinates (-31881, -31962) - Total accepts: 13
+2025-08-01 23:07:45,158 - INFO - Successfully clicked accept button!
+2025-08-01 23:07:46,924 - INFO - Application stopped by user
+2025-08-01 23:07:46,924 - INFO - Auto-accept application stopped. Total accepts: 13
